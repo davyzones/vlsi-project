@@ -1,0 +1,4 @@
+cat << 'EOF' > docs/state_diagram.txt
+NS_GREEN → NS_YELLOW → EW_GREEN → EW_YELLOW → NS_GREEN
+Emergency forces NS_GREEN
+EOF

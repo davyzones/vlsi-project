@@ -1,0 +1,9 @@
+cat << 'EOF' > .gitignore
+*.jou
+*.log
+*.wdb
+*.str
+*.cache
+.sim/
+.vivado/
+EOF

@@ -1,0 +1,5 @@
+cat << 'EOF' > docs/block_diagram.txt
+Clock → Clock Divider → FSM Controller
+Emergency → Priority Override
+Outputs → Traffic Lights (NS & EW)
+EOF
